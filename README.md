@@ -21,7 +21,7 @@ This userscript adds two independently configurable Strava heatmap layers (Cycli
 
 7. Open the Tampermonkey dashboard and make sure Strava Heatmaps for RideWithGPS is enabled.
 
-8. Visit https://www.strava.com/maps/global-heatmap and log in to your Strava account (users need to log in to Strava because the script uses Strava heatmap tiles).
+8. Visit https://www.strava.com/maps/global-heatmap and log in to your Strava account.
 
 
 **Usage**
